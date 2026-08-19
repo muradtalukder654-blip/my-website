@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function AdminLayout({children}:{children:React.ReactNode}){return <div className="adminwrap"><div className="container"><div style={{paddingTop:25,display:"flex",justifyContent:"space-between"}}><Link className="logo" href="/">LUMINA ADMIN</Link><Link href="/admin/login">Login</Link></div>{children}</div></div>}

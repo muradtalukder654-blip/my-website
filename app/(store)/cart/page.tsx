@@ -1,0 +1,3 @@
+import Link from "next/link";
+import { Header } from "@/components/store/Header";
+export default function Cart(){return <><Header/><main className="section"><div className="container"><div className="eyebrow">YOUR ORDER</div><h1>Cart</h1><div className="panel"><div className="empty">Cart UI starter is ready. Connect your client cart state here, then send the order to <code>/api/orders</code>.</div><Link className="btn" href="/shop">Continue Shopping</Link></div></div></main></>}

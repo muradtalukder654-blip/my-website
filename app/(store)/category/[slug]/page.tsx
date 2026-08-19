@@ -1,0 +1,4 @@
+import { getProducts } from "@/lib/products";
+import { ProductCard } from "@/components/store/ProductCard";
+import { Header } from "@/components/store/Header";
+export default async function Category({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const all=await getProducts();const products=all.filter((p:any)=>slug==="new-arrivals"?true:(p.category?.slug===slug));return <><Header/><main className="section"><div className="container"><div className="eyebrow">CATEGORY</div><h1>{slug.replaceAll("-"," ")}</h1><div className="grid">{products.map((p:any)=><ProductCard key={p.id} product={p}/>)}</div></div></main></>}
