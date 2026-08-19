@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "LUMINA — Women's Fashion",
+  title: "SONDHA — Women's Fashion",
   description: "Women's dress online store"
 };
 

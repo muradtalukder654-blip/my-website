@@ -17,8 +17,8 @@ export default async function Home() {
       <section className="section"><div className="container"><div className="sectionhead"><div><div className="eyebrow">OUR COLLECTION</div><h2>Featured Dresses</h2></div><Link href="/shop">View all</Link></div>
         <div className="grid">{products.map((p:any)=><ProductCard key={p.id} product={p}/>)}</div>
       </div></section>
-      <section className="about"><div className="container aboutgrid"><div><div className="eyebrow">LUMINA</div><h2>Simple shopping. Beautiful style.</h2></div><p>Easy ordering, quality women's fashion and a store you can manage yourself from the admin panel.</p></div></section>
+      <section className="about"><div className="container aboutgrid"><div><div className="eyebrow">SONDHA</div><h2>Simple shopping. Beautiful style.</h2></div><p>Easy ordering, quality women's fashion and a store you can manage yourself from the admin panel.</p></div></section>
     </main>
-    <footer><div className="container footer"><span>© 2026 LUMINA</span><span>Women's Fashion Store</span></div></footer>
+    <footer><div className="container footer"><span>© 2026 SONDHA</span><span>Women's Fashion Store</span></div></footer>
   </>;
 }

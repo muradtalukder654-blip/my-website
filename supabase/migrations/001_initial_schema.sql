@@ -93,7 +93,7 @@ create table if not exists public.banners (
 
 create table if not exists public.store_settings (
   id boolean primary key default true,
-  store_name text not null default 'LUMINA',
+  store_name text not null default 'SONDHA',
   phone text,
   whatsapp text,
   delivery_fee numeric(12,2) not null default 80,
